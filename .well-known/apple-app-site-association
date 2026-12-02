@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["RYR3XNBJ3U.app.kiloe"],
+        "components": [{ "/": "/join*", "comment": "Household invites" }]
+      }
+    ]
+  }
+}

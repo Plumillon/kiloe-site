@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.kiloe",
+      "sha256_cert_fingerprints": [
+        "8F:FE:E9:D9:BF:59:C1:91:30:96:A6:C8:0B:9D:43:C0:14:AD:FA:7D:A8:7C:C8:74:A6:F7:64:62:BC:48:C3:0A",
+        "C8:E0:CA:69:AB:6A:A2:FA:0B:35:44:3A:12:EC:97:74:32:2D:A0:58:3A:8F:7D:09:EA:21:64:AF:3F:0F:60:3A"
+      ]
+    }
+  }
+]
